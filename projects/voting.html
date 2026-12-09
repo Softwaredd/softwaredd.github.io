@@ -1,1 +1,186 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Voting Application | Moazin Masood</title><meta name="description" content="Computer science engineering portfolio and coursework case studies."><link rel="stylesheet" href="../style.css"></head><body><header><div class="wrap"><nav aria-label="Main navigation"><a class="brand" href="../index.html">Moazin Masood</a><div class="navlinks"><a href="../index.html#projects">Projects</a><a href="../index.html#about">About</a><a href="https://github.com/softwaredd">GitHub ↗</a></div></nav></div></header><main class="wrap article"><a href="../index.html#projects">← All projects</a><p class="eyebrow">CSC 131 / TEAM SOFTWARE ENGINEERING</p><h1>Voting Application</h1><p class="lede">A CSC 131 team web application. My responsibility was the complete backend, including the Express API and MySQL database.</p><p class="note">Coursework solution · implementation boundaries and verification are described below.</p><section><h2>System overview</h2><div class="pipeline" aria-label="Architecture flow"><span class="step">Browser UI</span><span class="arrow" aria-hidden="true">→</span><span class="step">Express API</span><span class="arrow" aria-hidden="true">→</span><span class="step">MySQL</span></div><p>The project combines HTML/CSS and JavaScript pages with a Node.js/Express backend and MySQL storage. The source contains account creation, login, poll listing, authenticated voting and result endpoints, plus administrator-only poll creation. Middleware separates authentication and administrator authorization.</p></section><section><h2>My contribution: backend and database</h2><p>I was responsible for the entire backend of this team project, including the API, database and server-side voting logic. The browser interface was part of the shared team project.</p><ul><li><strong>Account and access management:</strong> implemented account creation, bcrypt password hashing, login, JWT verification and administrator authorization middleware.</li><li><strong>REST API:</strong> implemented endpoints for listing polls, submitting or changing votes, checking vote status, retrieving results and creating polls as an administrator.</li><li><strong>Database:</strong> designed and implemented the MySQL relational schema, primary and foreign key relationships, database connection configuration and parameterized queries.</li><li><strong>Voting workflow:</strong> implemented deadline checking, existing-vote lookup and vote-count updates when a user changes their selection.</li></ul></section><section><h2>Relational database design</h2><div class="pipeline" aria-label="Database relationships"><span class="step">Users</span><span class="arrow" aria-hidden="true">→</span><span class="step">Polls</span><span class="arrow" aria-hidden="true">→</span><span class="step">Poll options</span></div><p>The four main tables are <code>users</code>, <code>polls</code>, <code>polloptions</code> and <code>votes</code>. A poll references its creator, options reference their poll, and a vote references a user, poll and selected option. Foreign keys maintain referential integrity, while a unique username constraint prevents duplicate account names.</p></section><section><h2>Engineering tradeoffs and next steps</h2><p>The current implementation updates the vote record and option counters through separate SQL statements. A stronger design would group these changes in a transaction, add a unique constraint on the user/poll pair, and verify that each submitted option belongs to the selected poll. These changes would help prevent inconsistent counts and concurrent duplicate submissions. These are proposed improvements, not features claimed to be implemented.</p></section><section><h2>Publication and limitations</h2><p>The original archive includes local environment configuration and a database export, so it is not linked publicly here. Source publication should follow a team permission and secrets review. No security audit or production election-readiness claim is made.</p></section></main><footer><div class="wrap">Moazin Masood · Computer Science · <a href="https://github.com/softwaredd">GitHub profile</a> · <a href="mailto:mamasood@csus.edu">mamasood@csus.edu</a></div></footer></body></html>
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>
+   Voting Application | Moazin Masood
+  </title>
+<meta content="Technical project case study | Moazin Masood" name="description"/>
+<link href="../style.css" rel="stylesheet"/>
+</head>
+<body>
+<header>
+<div class="wrap">
+<nav aria-label="Main navigation">
+<a class="brand" href="../index.html">
+      Moazin Masood
+     </a>
+<div class="navlinks">
+<a href="../index.html#skills">
+       Skills
+      </a>
+<a href="../index.html#projects">
+       Projects
+      </a>
+<a href="../index.html#about">
+       About
+      </a>
+<a href="https://github.com/softwaredd">
+       GitHub ↗
+      </a>
+</div>
+</nav>
+</div>
+</header>
+<main class="wrap article">
+<a href="../index.html#projects">
+    ← All projects
+   </a>
+<p class="eyebrow">
+    BACKEND DEVELOPMENT / TEAM PROJECT
+   </p>
+<h1>
+    Voting Application
+   </h1>
+<p class="lede">
+    A team-built web application for creating polls and managing votes. My responsibility was the complete backend, including the Express API and MySQL database.
+   </p>
+<section>
+<h2>
+     System overview
+    </h2>
+<div aria-label="Architecture flow" class="pipeline">
+<span class="step">
+      Browser UI
+     </span>
+<span aria-hidden="true" class="arrow">
+      →
+     </span>
+<span class="step">
+      Express API
+     </span>
+<span aria-hidden="true" class="arrow">
+      →
+     </span>
+<span class="step">
+      MySQL
+     </span>
+</div>
+<p>
+     The project combines HTML/CSS and JavaScript pages with a Node.js/Express backend and MySQL storage. The source contains account creation, login, poll listing, authenticated voting and result endpoints, plus administrator-only poll creation. Middleware separates authentication and administrator authorization.
+    </p>
+</section>
+<section>
+<h2>
+     My contribution: backend and database
+    </h2>
+<p>
+     I was responsible for the entire backend of this team project, including the API, database and server-side voting logic. The browser interface was part of the shared team project.
+    </p>
+<ul>
+<li>
+<strong>
+       Account and access management:
+      </strong>
+      implemented account creation, bcrypt password hashing, login, JWT verification and administrator authorization middleware.
+     </li>
+<li>
+<strong>
+       REST API:
+      </strong>
+      implemented endpoints for listing polls, submitting or changing votes, checking vote status, retrieving results and creating polls as an administrator.
+     </li>
+<li>
+<strong>
+       Database:
+      </strong>
+      designed and implemented the MySQL relational schema, primary and foreign key relationships, database connection configuration and parameterized queries.
+     </li>
+<li>
+<strong>
+       Voting workflow:
+      </strong>
+      implemented deadline checking, existing-vote lookup and vote-count updates when a user changes their selection.
+     </li>
+</ul>
+</section>
+<section>
+<h2>
+     Relational database design
+    </h2>
+<div aria-label="Database relationships" class="pipeline">
+<span class="step">
+      Users (1)
+     </span>
+<span aria-hidden="true" class="arrow">
+      →
+     </span>
+<span class="step">
+      Polls (many)
+     </span>
+<span aria-hidden="true" class="arrow">
+      →
+     </span>
+<span class="step">
+      Poll options (many)
+     </span>
+<span aria-hidden="true" class="arrow">
+      ·
+     </span>
+<span class="step">
+      Votes reference all three
+     </span>
+</div>
+<p>
+     The four main tables are
+     <code>
+      users
+     </code>
+     ,
+     <code>
+      polls
+     </code>
+     ,
+     <code>
+      polloptions
+     </code>
+     and
+     <code>
+      votes
+     </code>
+     . A poll references its creator, options reference their poll, and a vote references a user, poll and selected option. Foreign keys maintain referential integrity, while a unique username constraint prevents duplicate account names.
+    </p>
+</section>
+<section>
+<h2>
+     Engineering tradeoffs and next steps
+    </h2>
+<p>
+     The current implementation updates the vote record and option counters through separate SQL statements. A stronger design would group these changes in a transaction, add a unique constraint on the user/poll pair, and verify that each submitted option belongs to the selected poll. These changes would help prevent inconsistent counts and concurrent duplicate submissions. These are proposed improvements, not features claimed to be implemented.
+    </p>
+</section>
+<section>
+<h2>
+     Source availability
+    </h2>
+<p>
+     The original team repository is not linked here because its environment configuration and database export require a privacy and permissions review before public redistribution. No security audit or production election-readiness claim is made.
+    </p>
+</section>
+</main>
+<footer>
+<div class="wrap">
+    Moazin Masood · Computer Science ·
+    <a href="https://github.com/softwaredd">
+     GitHub profile
+    </a>
+    ·
+    <a href="mailto:mamasood@csus.edu">
+     mamasood@csus.edu
+    </a>
+</div>
+</footer>
+</body>
+</html>

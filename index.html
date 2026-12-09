@@ -1,1 +1,375 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Engineering portfolio | Moazin Masood</title><meta name="description" content="Computer science engineering portfolio and coursework case studies."><link rel="stylesheet" href="style.css"></head><body><header><div class="wrap"><nav aria-label="Main navigation"><a class="brand" href="index.html">Moazin Masood</a><div class="navlinks"><a href="index.html#projects">Projects</a><a href="index.html#about">About</a><a href="https://github.com/softwaredd">GitHub ↗</a></div></nav></div></header><main class="wrap"><section class="hero"><div class="eyebrow">Engineering portfolio</div><h1>Moazin Masood</h1><p class="lede">Computer Science student focused on networking, systems and software engineering. Exploring how protocols, concurrent state and reliable software fit together.</p><div class="actions"><a class="button" href="#projects">Explore projects</a><a class="button secondary" href="https://github.com/softwaredd">GitHub ↗</a><a class="button secondary" href="mailto:mamasood@csus.edu">Email me</a></div></section><section class="section" id="projects"><h2>Selected projects</h2><div class="grid"><article class="card featured"><div class="tag">CSC 138 · Java 21 · Routing · FEATURED</div><h3>Routing, Convergence, and Observability</h3><p>Consistent forwarding snapshots after topology events, verified with independent oracle and concurrency checks.</p><div class="metrics"><div class="metric"><b>9/9</b><span>unit checks</span></div><div class="metric"><b>25</b><span>random trials</span></div><div class="metric"><b>8</b><span>edge cases</span></div></div><a href="projects/p3.html">Read case study →</a> &nbsp; · &nbsp; <a href="https://github.com/softwaredd/csc138-networking/tree/main/p3">Source ↗</a></article><article class="card "><div class="tag">CSC 138 · UDP · Transport</div><h3>Reliable UDP File Transfer</h3><p>Sliding windows, fast retransmit, adaptive RTT/RTO and congestion control.</p><a href="projects/p2.html">Read case study →</a> &nbsp; · &nbsp; <a href="https://github.com/softwaredd/csc138-networking/tree/main/p2">Source ↗</a></article><article class="card "><div class="tag">CSC 138 · HTTP · Protocols</div><h3>Model Access Gateway</h3><p>Concurrent WHOIS and Redis metering with an RFC 868 time service.</p><a href="projects/p1.html">Read case study →</a> &nbsp; · &nbsp; <a href="https://github.com/softwaredd/csc138-networking/tree/main/p1">Source ↗</a></article><article class="card "><div class="tag">CSC 138 · API security</div><h3>Edge API Security Policy Engine</h3><p>Token buckets, object-level authorization and schema allowlists.</p><a href="projects/p4.html">Read case study →</a> &nbsp; · &nbsp; <a href="https://github.com/softwaredd/csc138-networking/tree/main/p4">Source ↗</a></article><article class="card "><div class="tag">CSC 131 · Team project</div><h3>Voting Application</h3><p>Team voting application: responsible for the backend, REST API, authentication and MySQL database.</p><a href="projects/voting.html">Read case study →</a></article></div></section><section class="section" id="about"><h2>About</h2><p>My coursework spans computer networking and software engineering, with interests in systems, hardware and performance. These projects focus on understanding implementation boundaries, reasoning about failure cases and using test evidence to evaluate behavior.</p><p><strong>Tools and concepts:</strong> Java, Python, TCP/UDP, HTTP, routing, synchronization, Node.js, Express, MySQL, Git.</p><p class="note">Coursework solutions and supplementary materials were developed with AI assistance. Each case study distinguishes the course-provided scaffold from the implemented solution and identifies the scope of its verification.</p><p><a href="https://github.com/softwaredd">Find me on GitHub</a> · <a href="mailto:mamasood@csus.edu">mamasood@csus.edu</a></p></section></main><footer><div class="wrap">Moazin Masood · Computer Science · <a href="https://github.com/softwaredd">GitHub profile</a> · <a href="mailto:mamasood@csus.edu">mamasood@csus.edu</a></div></footer></body></html>
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Moazin Masood | Software &amp; Systems Portfolio
+  </title>
+  <meta content="Moazin Masood, computer science student at Sacramento State. Networking, backend development, systems programming and technical project case studies." name="description"/>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header>
+   <div class="wrap">
+    <nav aria-label="Main navigation">
+     <a class="brand" href="index.html">
+      Moazin Masood
+      <span class="brandmark">
+       .
+      </span>
+     </a>
+     <div class="navlinks">
+      <a href="#skills">
+       Skills
+      </a>
+      <a href="#projects">
+       Projects
+      </a>
+      <a href="#about">
+       About
+      </a>
+      <a href="https://github.com/softwaredd">
+       GitHub ↗
+      </a>
+     </div>
+    </nav>
+   </div>
+  </header>
+  <main class="wrap">
+   <section class="hero">
+    <div class="eyebrow">
+     Computer Science · Sacramento State
+    </div>
+    <h1>
+     Moazin Masood
+     <span class="brandmark">
+      .
+     </span>
+    </h1>
+    <p class="hero-title">
+     Software, networking &amp; systems engineering
+    </p>
+    <p class="lede">
+     I'm a computer science student interested in building reliable networked applications, understanding system behavior under failure, and developing backend services with clear interfaces and consistent state.
+    </p>
+    <div class="actions">
+     <a class="button" href="#projects">
+      Explore my work →
+     </a>
+     <a class="button secondary" href="https://github.com/softwaredd">
+      GitHub ↗
+     </a>
+     <a class="button secondary" href="mailto:mamasood@csus.edu">
+      Contact me
+     </a>
+    </div>
+   </section>
+   <section class="section" id="skills">
+    <div class="eyebrow">
+     Technical capabilities
+    </div>
+    <h2>
+     Skills &amp; technologies
+    </h2>
+    <p class="sectionintro">
+     Skills applied in the projects below, with specific implementations and evidence.
+    </p>
+    <div class="skillgrid">
+     <article class="skill">
+      <h3>
+       Languages &amp; tools
+      </h3>
+      <p>
+       Java 21 · Python · JavaScript · SQL · Bash · Git &amp; GitHub
+      </p>
+      <a href="projects/p3.html">
+       Java &amp; Python in practice →
+      </a>
+     </article>
+     <article class="skill">
+      <h3>
+       Computer networking
+      </h3>
+      <p>
+       TCP/UDP sockets · HTTP/1.1 · routing · congestion control · network protocol framing
+      </p>
+      <a href="projects/p2.html">
+       Transport implementation →
+      </a>
+     </article>
+     <article class="skill">
+      <h3>
+       Backend &amp; databases
+      </h3>
+      <p>
+       Node.js · Express · REST APIs · MySQL · relational modeling · parameterized queries
+      </p>
+      <a href="projects/voting.html">
+       Backend and database design →
+      </a>
+     </article>
+     <article class="skill">
+      <h3>
+       Concurrent systems
+      </h3>
+      <p>
+       Virtual threads · synchronization · atomic updates · immutable snapshots · consistency
+      </p>
+      <a href="projects/p3.html">
+       Routing control plane →
+      </a>
+     </article>
+     <article class="skill">
+      <h3>
+       Application security
+      </h3>
+      <p>
+       JWT · bcrypt · access control · rate limiting · input validation · fail-closed policies
+      </p>
+      <a href="projects/p4.html">
+       API policy engine →
+      </a>
+     </article>
+     <article class="skill">
+      <h3>
+       Testing &amp; debugging
+      </h3>
+      <p>
+       Unit tests · integration tests · randomized stress testing · trace analysis · packet-loss simulation
+      </p>
+      <a href="projects/p2.html">
+       Verification under network faults →
+      </a>
+     </article>
+    </div>
+   </section>
+   <section class="section" id="projects">
+    <div class="eyebrow">
+     Selected work
+    </div>
+    <h2>
+     Engineering projects
+    </h2>
+    <p class="sectionintro">
+     Technical case studies that explain design decisions, implementation boundaries, failure modes and verification.
+    </p>
+    <div class="grid">
+     <article class="card featured">
+      <div class="tag">
+       FEATURED CASE STUDY / NETWORK SYSTEMS / JAVA 21
+      </div>
+      <h3>
+       Routing, Convergence &amp; Observability
+      </h3>
+      <p>
+       A routing controller that produces consistent forwarding tables during link failures, partitions and recovery. The implementation serializes topology changes, computes against one snapshot and publishes complete generations atomically.
+      </p>
+      <div class="metrics">
+       <div class="metric">
+        <b>
+         9/9
+        </b>
+        <span>
+         focused tests
+        </span>
+       </div>
+       <div class="metric">
+        <b>
+         25
+        </b>
+        <span>
+         randomized trials
+        </span>
+       </div>
+       <div class="metric">
+        <b>
+         394
+        </b>
+        <span>
+         accepted stress events
+        </span>
+       </div>
+      </div>
+      <div class="chips">
+       <span>
+        Concurrency
+       </span>
+       <span>
+        Graph algorithms
+       </span>
+       <span>
+        TCP / JSON
+       </span>
+       <span>
+        Observability
+       </span>
+      </div>
+      <div class="projectlinks">
+       <a href="projects/p3.html">
+        Explore case study →
+       </a>
+       <a href="https://github.com/softwaredd/csc138-networking/tree/main/p3">
+        Source code ↗
+       </a>
+      </div>
+     </article>
+     <article class="card">
+      <div class="tag">
+       RELIABLE TRANSPORT / JAVA
+      </div>
+      <h3>
+       Reliable UDP File Transfer
+      </h3>
+      <p>
+       TCP-inspired sender with sliding windows, fast retransmit and adaptive timing. Validated with 15 transfer scenarios including loss, delay and reordering.
+      </p>
+      <div class="chips">
+       <span>
+        UDP
+       </span>
+       <span>
+        Congestion control
+       </span>
+       <span>
+        RTT / RTO
+       </span>
+      </div>
+      <div class="projectlinks">
+       <a href="projects/p2.html">
+        Case study →
+       </a>
+       <a href="https://github.com/softwaredd/csc138-networking/tree/main/p2">
+        Source ↗
+       </a>
+      </div>
+     </article>
+     <article class="card">
+      <div class="tag">
+       BACKEND ENGINEERING / TEAM PROJECT
+      </div>
+      <h3>
+       Voting Application
+      </h3>
+      <p>
+       Owned the backend of a team web application, including its REST API, MySQL database, account authentication and voting logic.
+      </p>
+      <div class="chips">
+       <span>
+        Node.js
+       </span>
+       <span>
+        Express
+       </span>
+       <span>
+        MySQL
+       </span>
+       <span>
+        JWT
+       </span>
+      </div>
+      <div class="projectlinks">
+       <a href="projects/voting.html">
+        Case study →
+       </a>
+      </div>
+     </article>
+     <article class="card">
+      <div class="tag">
+       PROTOCOL INTEGRATION / JAVA
+      </div>
+      <h3>
+       Model Access Gateway
+      </h3>
+      <p>
+       HTTP gateway combining WHOIS, Redis-compatible atomic counters and an RFC 868 time service to enforce per-user access quotas.
+      </p>
+      <div class="chips">
+       <span>
+        HTTP
+       </span>
+       <span>
+        RESP2
+       </span>
+       <span>
+        Concurrent I/O
+       </span>
+      </div>
+      <div class="projectlinks">
+       <a href="projects/p1.html">
+        Case study →
+       </a>
+       <a href="https://github.com/softwaredd/csc138-networking/tree/main/p1">
+        Source ↗
+       </a>
+      </div>
+     </article>
+     <article class="card">
+      <div class="tag">
+       API SECURITY / JAVA
+      </div>
+      <h3>
+       Edge API Security Policy Engine
+      </h3>
+      <p>
+       Ordered request policy pipeline with per-IP token buckets, ownership checks and strict schema validation. Twelve independent verification checks.
+      </p>
+      <div class="chips">
+       <span>
+        Authorization
+       </span>
+       <span>
+        Rate limiting
+       </span>
+       <span>
+        Validation
+       </span>
+      </div>
+      <div class="projectlinks">
+       <a href="projects/p4.html">
+        Case study →
+       </a>
+       <a href="https://github.com/softwaredd/csc138-networking/tree/main/p4">
+        Source ↗
+       </a>
+      </div>
+     </article>
+    </div>
+   </section>
+   <section class="section" id="about">
+    <div class="eyebrow">
+     Background
+    </div>
+    <h2>
+     About me
+    </h2>
+    <p>
+     I'm studying computer science at California State University, Sacramento. My interests span backend software, networking, computer hardware and performance. I enjoy working through how systems behave when something goes wrong—whether a packet is lost, a link fails or concurrent requests compete for the same resource.
+    </p>
+    <p>
+     My portfolio brings together work from computer networks (CSC 138) and software engineering (CSC 131). The individual case studies identify the parts implemented in each project, credit supplied infrastructure and describe what was actually tested. AI tools assisted with implementation and documentation.
+    </p>
+    <div class="actions">
+     <a class="button secondary" href="https://github.com/softwaredd">
+      GitHub profile ↗
+     </a>
+     <a class="button secondary" href="mailto:mamasood@csus.edu">
+      mamasood@csus.edu
+     </a>
+    </div>
+   </section>
+  </main>
+  <footer>
+   <div class="wrap">
+    Moazin Masood · Computer Science ·
+    <a href="https://github.com/softwaredd">
+     GitHub
+    </a>
+    ·
+    <a href="mailto:mamasood@csus.edu">
+     Contact
+    </a>
+   </div>
+  </footer>
+ </body>
+</html>
